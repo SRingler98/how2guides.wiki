@@ -35,7 +35,7 @@ In this case we want the latest which is version 2.5.2.
 
 Unzip the archive into it's own directory.
 
-    tar -xg openvpn-2.5.2.tar.gz
+    tar -xf openvpn-2.5.2.tar.gz
 
 
 ---
